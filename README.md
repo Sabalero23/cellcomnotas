@@ -37,28 +37,7 @@ Para actualizar, instalá la versión nueva encima de la anterior: las notas se 
 - Las copias en archivo incluyen en texto legible las notas que no están bloqueadas.
 - Si el teléfono tiene activada la copia de seguridad de Google, Android también puede guardar ahí la base de notas.
 
-## Compilar
 
-Hace falta JDK 17 o superior y Android SDK 35.
-
-```
-git clone https://github.com/Sabalero23/cellcomnotas.git
-cd cellcomnotas
-./gradlew assembleDebug
-```
-
-En Windows: `.\gradlew assembleDebug`. El APK queda en `app/build/outputs/apk/debug/`.
-
-La [guía](docs/GUIA.md) explica cómo firmar y publicar versiones, instalar el servidor de copias y cambiar la gráfica.
-
-## Estructura
-
-| Carpeta | Contenido |
-| --- | --- |
-| `app/` | La aplicación, en Java y sin librerías externas |
-| `servidor/` | Servidor de copias: un solo archivo PHP 8.1+, sin base de datos |
-| `docs/` | Guía y novedades de la versión |
-| `diseno/` | Kit gráfico original |
 
 ## Problemas frecuentes
 
