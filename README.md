@@ -41,8 +41,6 @@ La app avisa cuando hay una versión nueva y ofrece instalarla. Las notas se con
 - Las copias en archivo incluyen en texto legible las notas que no están bloqueadas.
 - Si el teléfono tiene activada la copia de seguridad de Google, Android también puede guardar ahí la base de notas.
 
-La [guía](docs/GUIA.md) explica cómo compilar con Android Studio, firmar y publicar versiones, instalar el servidor de copias y cambiar la gráfica.
-
 ## Problemas frecuentes
 
 **Un recordatorio no suena.** En la app, abrí Ajustes → Recordatorios, corregí lo que aparezca con ✗ y tocá "Probar un recordatorio". En Xiaomi, Oppo, Vivo, Huawei y similares, activá también el inicio automático.
